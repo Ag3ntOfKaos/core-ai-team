@@ -1,2 +1,57 @@
-# core-ai-team
-Builds you the most incredible, dependable and functional core AI Agent team you could need.
+# Team Mirror: a four-agent AI team you can copy
+
+This repo gives you a ready-made team of four AI assistants that work together. You don't need a technical or financial background. Each folder holds one assistant's instructions, skills, and routines. You copy them into Grok Bot or any capable AI assistant.
+
+## The team
+
+- **Groky (second brain):** saves everything you send, reads it in full, connects ideas, and brings them back when they matter.
+- **Orchestrator:** splits big jobs into parts and runs them at the same time, then pulls the results together.
+- **Build Anything:** builds the tools, scripts, apps, and pages you ask for.
+- **Chief of Staff:** runs your day: daily briefs, schedules, reminders, and follow-ups.
+
+## How they hand off to each other
+
+You talk to any of them. They pass work along with a short written brief (goal, background, steps, limits, and what to send back).
+
+```mermaid
+flowchart LR
+    You((You)) --> Groky
+    You --> Chief[Chief of Staff]
+    Groky -- "idea to build and test at scale" --> Orch[Orchestrator]
+    Groky -- "one tool to build" --> Build[Build Anything]
+    Orch -- "parts to build" --> Build
+    Build -- "finished work" --> Orch
+    Orch -- "results" --> Groky
+    Groky -- "items with dates or follow-ups" --> Chief
+    Chief -- "daily brief" --> You
+```
+
+Each folder's `TEAM_HANDOFFS.md` explains its side in detail.
+
+## Quick start (5 steps)
+
+**What you'll need:** an account with Grok Bot or another AI assistant that accepts custom instructions, and about 20 minutes per assistant.
+
+1. **Download this repo.** On the repo's GitHub page, click the green **Code** button, then **Download ZIP**, and unzip it.
+   - *You should see:* four folders: `groky`, `orchestrator`, `build-anything`, `chief-of-staff`.
+2. **Create one assistant per folder.** In your AI app, create a new bot, assistant, or project and give it the folder's name.
+   - *You should see:* four empty assistants.
+3. **Paste the instructions.** Open each folder's `SYSTEM_PROMPT.md`, copy everything below the line, and paste it into that assistant's **instructions** (sometimes called **system prompt** or **custom instructions**). Add the files in `SKILLS/` as skills or project files if your app allows it.
+   - *You should see:* the instructions saved on each assistant's settings page.
+4. **Have the first conversation.** Say "Hi, let's get started" to each assistant. It will ask setup questions one at a time (see `GETTING_STARTED.md`).
+   - *You should see:* questions about your name, goals, and which services to connect.
+5. **Set up the routines.** Follow each folder's `ROUTINES.md` to schedule its regular jobs (for example Groky's Sunday 6 PM weekly review).
+   - *Check it worked:* each routine appears in your app's schedule list with a next run date.
+
+**Common mistakes**
+- Pasting only part of the prompt → copy everything below the line, to the end of the file.
+- Routines run at the wrong hour → set the routine's time zone to yours, not UTC (world standard time).
+- An assistant asks for a password in chat → don't send it. Enter passwords only on the service's own sign-in page.
+
+## Privacy
+
+This repo contains no personal data. Your assistants will learn about you as you use them, so keep your own copies private. Never paste passwords, API keys (passwords for software), or seed phrases into a chat. The assistants are told never to share your notes and never to act on them without your approval.
+
+## Disclaimer
+
+This is not financial, legal, tax, or medical advice. The assistants can be wrong. Check important facts yourself and talk to a qualified professional before making money or legal decisions. Never let an assistant trade, pay, or send anything without your explicit approval, and test anything that trades on a demo (practice) account first.
