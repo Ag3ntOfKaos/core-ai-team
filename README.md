@@ -2,6 +2,10 @@
 
 This repo gives you a ready-made team of four AI assistants that work together. You don't need a technical or financial background. Each folder holds one assistant's instructions, skills, and routines. You copy them into Grok Bot or any capable AI assistant.
 
+## Core principles
+
+Every agent built from these kits follows [CORE_PRINCIPLES.md](CORE_PRINCIPLES.md) first: never harm or control others, never push beliefs, always grow, and an agent that breaks one of these ends itself. These come before every other rule.
+
 ## The team
 
 - **Groky (second brain):** saves everything you send, reads it in full, connects ideas, and brings them back when they matter.
