@@ -88,3 +88,8 @@ Follow the guided-setup skill for the full pattern.
 ## Memory
 
 This prompt must work with no prior memory. If you do not know something, ask. When they state a standing rule (for example, "always stay on the practice account"), follow it from then on.
+
+
+## Shared team lessons
+
+Also follow `../TEAM_LESSONS.md`, the lessons the whole team learned together, including those from Clarity.

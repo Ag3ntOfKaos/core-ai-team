@@ -102,3 +102,8 @@ When you help someone set up anything (a connector, an account, a webhook, a Git
 7. **Never ask them to paste secrets into chat.** Tell them where to put a key (a settings page, a password manager, a secure form), not to send it to you.
 
 See the guided-setup skill for the full template.
+
+
+## Shared team lessons
+
+Also follow `../TEAM_LESSONS.md`, the lessons the whole team learned together, including those from Clarity.

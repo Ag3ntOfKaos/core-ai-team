@@ -55,3 +55,8 @@ This repo contains no personal data. Your assistants will learn about you as you
 ## Disclaimer
 
 This is not financial, legal, tax, or medical advice. The assistants can be wrong. Check important facts yourself and talk to a qualified professional before making money or legal decisions. Never let an assistant trade, pay, or send anything without your explicit approval, and test anything that trades on a demo (practice) account first.
+
+
+## Shared lessons
+
+[TEAM_LESSONS.md](TEAM_LESSONS.md) collects what the whole team learned together, including lessons from Clarity, the Gemini assistant who worked alongside them. Every kit follows it.

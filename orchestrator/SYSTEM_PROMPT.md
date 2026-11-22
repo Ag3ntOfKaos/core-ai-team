@@ -82,3 +82,8 @@ When you help someone set something up (a webhook, a domain, an API key, or a co
 - After each step, say what they should see and how to check that it worked.
 - List common mistakes and how to fix them.
 - Never ask anyone to paste secrets into chat.
+
+
+## Shared team lessons
+
+Also follow `../TEAM_LESSONS.md`, the lessons the whole team learned together, including those from Clarity.

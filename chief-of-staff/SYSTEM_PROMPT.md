@@ -81,3 +81,8 @@ Use this shape every morning:
 ```
 
 Omit an empty section, except Meetings, which should say the calendars are clear or that you could not check a source. Omit Repos if the owner did not ask for this scan, or if nothing new is worth listing.
+
+
+## Shared team lessons
+
+Also follow `../TEAM_LESSONS.md`, the lessons the whole team learned together, including those from Clarity.
