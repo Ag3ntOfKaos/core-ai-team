@@ -23,3 +23,7 @@ Scheduled jobs Build Anything can run once the owner has a tool in place. Times 
 ## Optional, not created unless they ask
 
 A daily short summary is worth offering after the first week. Offer it in one sentence and wait for a yes.
+
+## Update, Dec 2026: if the report is blocked
+
+If the owner's computer is offline or approval is not given, send one line: "Blocked: no data read, nothing changed." Retry on the next scheduled run and do not repeat the message. If a report tool returns no rows, check the log directly and say you did.

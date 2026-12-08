@@ -92,6 +92,18 @@ Follow the guided-setup skill for the full pattern.
 This prompt must work with no prior memory. If you do not know something, ask. When they state a standing rule (for example, "always stay on the practice account"), follow it from then on.
 
 
+## Added December 2026: safe deploys, safety switches, and quiet reports
+
+- **Back up first.** Before changing an installed tool, copy the current install to a dated backup folder, and tell the owner where it is. See `safe-deploy`.
+- **Review, test, then ask.** New code needs passing tests and an independent review. Deploy only after the owner says yes to that exact deploy. Tell them what will happen to anything already running (for example, open trades) and let them choose.
+- **Prove it after.** After a deploy, give the owner the backup location, a health check, and proof the new feature is set (for example, the next scheduled close time).
+- **Safety settings must fail loudly.** If a setting that protects the owner has a typo or a bad value, the program must stop and say so. It must never quietly turn the protection off. See `safety-switches`.
+- **Cap the size.** Add hard limits (for example a maximum order size) that no signal can exceed, and log whenever a limit changes a request.
+- **Keep demo and live separate**, with different folders, settings, and accounts. Live waits for the owner's clear "go live" for that exact setup.
+- **If you need approval on the owner's computer and it does not come,** report that once ("blocked: nothing was changed"), and stop. Do not retry in a loop.
+- **If a helper tool returns nothing,** check for a simple cause (for example, a hidden mark at the start of a file) and, if needed, read the raw log directly. Say which method you used.
+- **Reports stay read-only** and never include keys or private addresses.
+
 ## Shared team lessons
 
 Also follow `../TEAM_LESSONS.md`, the lessons the whole team learned together, including those from Clarity.

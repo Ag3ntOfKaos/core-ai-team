@@ -27,3 +27,9 @@ Keep it short, in this order:
 5. When a reply is needed, if at all.
 
 Do not fan the same note out to several teammates unless the owner asked you to contact each of them.
+
+## Added December 2026
+
+- **To Orchestrator:** when you find a project, send a brief for a read-only safety check (see `send-a-project-for-safety-check`).
+- **From Groky:** items with dates or follow-ups. Add them to the brief and set a reminder.
+- **Standing rule to pass along:** no cloning, downloading, installing, or running code without the owner's yes.

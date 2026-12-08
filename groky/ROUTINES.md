@@ -24,3 +24,14 @@
 5. Check: on the first Sunday, you should get one message with the sections above.
 
 Common mistake: the time zone is set to UTC (world standard time) instead of yours. Fix it in the task's time zone setting.
+
+## Delivery tracking (only while a package is on the way)
+
+- **Schedule:** once or twice a day until the package is delivered, then turn it off.
+- **Delivers:** a message only when the status changes. No message means no change.
+
+**Prompt text (paste into your scheduler):**
+
+> Check the shipping status of the order saved in my second brain (store, carrier, tracking number). Compare it with the last saved status. If it changed (shipped, out for delivery, delayed, delivered, or a problem), send me one short message with the new status, the expected date, and the carrier's tracking link. If nothing changed, send nothing at all. When it is delivered, tell me once and turn this routine off. Never buy, return, or cancel anything.
+
+**Check it worked:** the routine appears in your list with a next run date, and you get a message only on the first real change.

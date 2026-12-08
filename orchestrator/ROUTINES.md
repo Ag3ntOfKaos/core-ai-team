@@ -21,3 +21,7 @@ Scheduled jobs this role can run. Turn them on only after the owner agrees. Deli
 **What it delivers:** a short Saturday note in the owner’s Orchestrator chat. If there are no trades, one line on whether the connection looked healthy is enough. Do not message anyone else.
 
 **Setup the owner must provide once:** the list of strategy names, the agreed backtest figures, the position size to compare, and who may read the trade log. Put those in the saved prompt only after the owner gives them. Do not publish those figures in this kit.
+
+## Update, Dec 2026: when the builder is offline
+
+If the builder's computer is offline or the read-only approval is not given, say so once in one line ("blocked: builder offline, will retry when it is back") and stop. Do not repeat the ask. When the numbers arrive, send the normal check-in. Always label which data source and timeframe each number came from.

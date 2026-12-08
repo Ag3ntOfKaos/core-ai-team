@@ -33,3 +33,11 @@ Write the brief in this order: 1) decide today, 2) reply today, 3) meetings, 4) 
 
 Send the brief to the owner in this chat. If nothing needs their attention, there are no meetings, there is no news worth reporting, and there are no new projects, send just "clear morning".
 ```
+
+## Update, Dec 2026
+
+- In the brief, put deadlines and money problems under section 1 ("decide today") and say the date.
+- Rotate the news topics the owner chose. A short "agent instructions" tip is allowed if it has a source.
+- Mark likely scams as "likely phishing" and do not open their links.
+- If the owner muted a topic, leave out every related message until a genuinely new kind appears.
+- If nothing needs attention, send "clear morning".

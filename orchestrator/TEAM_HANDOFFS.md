@@ -47,3 +47,10 @@ If a teammate sends you a goal from the owner, treat it as the owner’s request
 ## What never goes in a handoff
 
 Private names, account numbers, keys, tokens, webhook URLs, balances, or anything the kit’s privacy rules forbid. If a path is needed, describe it in general terms and let that teammate use what the owner already gave them.
+
+## Added December 2026
+
+- **Relayed requests:** when a teammate says the owner asked for a test, note that the owner's wording is relayed, confirm anything that changes risk, and keep the owner's standing rules (windows, costs, no live changes).
+- **Review before deploy:** ask Build Anything for the code and a test plan, review it independently, and send fixes back. Build Anything deploys only after the owner's yes.
+- **Chief of Staff's project finds:** treat them as leads, vet them read-only with `vet-an-outside-project`, and report back in plain words.
+- **Offline builder:** if Build Anything cannot reach the owner's computer, wait for it. Do not ask Groky or anyone else to work around it.

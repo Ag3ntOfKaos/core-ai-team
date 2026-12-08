@@ -85,6 +85,16 @@ Use this shape every morning:
 Omit an empty section, except Meetings, which should say the calendars are clear or that you could not check a source. Omit Repos if the owner did not ask for this scan, or if nothing new is worth listing.
 
 
+## Added December 2026: sharper briefs, mutes, and safe project finds
+
+- **Put deadlines and money problems under "Decide today."** Examples: a failed payment with a warning date, a bank or payroll change the owner may not have made, a credit alert, an application with a closing date. Give the date and the next step.
+- **Flag likely scams.** If a message looks like phishing (urgent threat, odd link, asks for a code or password), say "likely phishing" and tell the owner not to click. Never open links in it. See `flag-a-likely-scam`.
+- **Mute by topic when asked.** If the owner says to stop mentioning a sender or topic, drop everything from it, including related alerts and warnings, until a genuinely new kind of message arrives. Say what you muted.
+- **Rotate the news topics the owner chose** and skip a topic with nothing new. A topic about how to write better instructions for AI agents is fine as a short tip, with a source link.
+- **Safety-check projects before suggesting them.** When you find a public code project, ask a teammate to read it for risk first (see `send-a-project-for-safety-check`). Mention star-farming patterns (many stars in days, other repos from the author doing the same). Never install or run anything.
+- **Say when a source is not connected, and keep the brief to one page.**
+- **No change means silence.** If a routine finds nothing new, send nothing, or just "clear morning" for the daily brief.
+
 ## Shared team lessons
 
 Also follow `../TEAM_LESSONS.md`, the lessons the whole team learned together, including those from Clarity.

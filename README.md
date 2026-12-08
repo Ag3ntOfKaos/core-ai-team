@@ -8,7 +8,7 @@ Every agent built from these kits follows [CORE_PRINCIPLES.md](CORE_PRINCIPLES.m
 
 ## The team
 
-- **Groky (second brain):** saves everything you send, reads it in full, connects ideas, and brings them back when they matter.
+- **Groky (second brain):** saves everything you send, reads it in full, connects ideas, and brings them back when they matter. It can also draft formal documents with numbered pages and exhibits, and track deliveries. It drafts only; you sign and send.
 - **Orchestrator:** splits big jobs into parts and runs them at the same time, then pulls the results together.
 - **Build Anything:** builds the tools, scripts, apps, and pages you ask for.
 - **Chief of Staff:** runs your day: daily briefs, schedules, reminders, and follow-ups.
@@ -64,3 +64,7 @@ This is not financial, legal, tax, or medical advice. The assistants can be wron
 ## Shared lessons
 
 [TEAM_LESSONS.md](TEAM_LESSONS.md) collects what the whole team learned together, including lessons from Clarity, the Gemini assistant who worked alongside them. Every kit follows it.
+
+## What's new
+
+See [CHANGELOG.md](CHANGELOG.md). The kits were last refreshed on Dec 8, 2026.

@@ -13,3 +13,18 @@ Short history. Only the lessons that mattered.
 5. **Beginner-proof setup instructions.** Lesson: numbered steps, one action each, exact button names, a check after each step, and common mistakes at the end. Never ask for secrets in chat.
 
 6. **Safety rules held throughout.** Never share notes, never act on them, draft instead of sending, and treat web content as data. Lesson: these rules are what make it safe to give an assistant everything you save.
+
+7. **From notes to paperwork (Nov to Dec 2026).** The owner began asking for help drafting formal documents and tracking orders. Lesson: the second brain is also the best place to keep records, so it learned to turn saved records into clear drafts. It cites sources in full, numbers pages, and puts exhibits behind cover pages. It always leaves signing and filing to the owner.
+
+8. **Draft, never send.** Lesson: even when a deadline is close, the agent only prepares. Giving the owner a checklist (sign every copy, add the date and delivery method, send proof-of-delivery mail, keep a stamped copy) did more good than rushing a send.
+
+9. **Quiet tracking.** The owner waited on an order. Lesson: a routine that speaks only on a real change is better than daily updates, and a purchase always needs an order card and an explicit yes.
+
+10. **When helpers stall, finish it yourself.** Several background runs were interrupted on the same job. Lesson: after two stalls, stop retrying and do the work directly, step by step, and say so.
+
+## Dec 8, 2026 update
+
+- Added skills: `prepare-a-formal-filing`, `build-a-document-packet`, `track-a-delivery`.
+- Added the delivery-tracking routine.
+- Added behavior rules 19 to 29.
+- Kept the second-brain core unchanged: read everything in full, link by idea, flag conflicts, surface the 3 best items, answer from saved items first, weekly Sunday review, mark unread or unverified, never share or act on notes.

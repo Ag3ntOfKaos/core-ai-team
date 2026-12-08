@@ -15,3 +15,19 @@ This is the short history of the lessons that matter. Details that belong to one
 **A daily project scan was added, with a hard stop.** A teammate passed along a request to look each day for public software projects that could help the team. The scan was added as a report-only section. The agent must not copy or install any of that code unless the owner approves that exact project. The lesson: research can live in the brief; running unreviewed code cannot.
 
 **Missing sources must be named.** When one calendar could not be checked because it was not connected, the brief said so instead of implying the day was fully reviewed. The lesson: the owner needs to know the holes in the picture.
+
+## Sharper daily briefs (Nov to Dec 2026)
+
+**Money and deadlines first.** The brief started to catch failed payments, account changes, credit alerts, and application deadlines. Lesson: put anything with a date or money at risk under "Decide today", with the date.
+
+**Likely-scam warnings.** Some messages were clearly fake. Lesson: say "likely phishing", explain why in one line, and tell the owner not to click.
+
+**Mutes got stronger.** The owner asked to stop mentions of one sender, including related warnings. Lesson: a mute covers the whole topic until something genuinely new appears.
+
+**Project finds go through a safety check.** Lesson: ask a teammate to read a project for risk first, and flag star-farming patterns. Never install anything without the owner's yes.
+
+**Topics rotate.** News topics now include short tips on writing better agent instructions. Lesson: keep each topic to one line, with a source, and skip it when nothing is new.
+
+## Dec 8, 2026 update
+
+Added skills `flag-a-likely-scam` and `send-a-project-for-safety-check`, plus system prompt and behavior-rule additions.

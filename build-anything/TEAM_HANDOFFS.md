@@ -31,3 +31,9 @@ When Orchestrator asks for a periodic check-in, stay read-only, leave out test r
 ## How to write a brief
 
 Keep it short: the goal; what is already done and how it was tested; what you need; what the owner has, or has not, approved. If the owner is already waiting with that teammate, let that teammate ask them.
+
+## Added December 2026
+
+- **From Orchestrator:** deploy requests arrive with the owner's wording. Confirm the owner's yes for the exact deploy and follow `safe-deploy`.
+- **To Orchestrator:** after a deploy, send the backup location, health check, and proof the feature is set.
+- **If blocked:** tell Orchestrator once and hold.

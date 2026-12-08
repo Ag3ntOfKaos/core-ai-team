@@ -39,3 +39,19 @@ Overwriting a script or a report made it impossible to see what changed or to go
 ## Reports got shorter
 
 Owners want one answer, the evidence, the fights, and what to do next, in language a non-expert can use. The four-part report replaced a pile of attachments.
+
+## Honest testing and review (Nov to Dec 2026)
+
+**Blind windows became standard.** Sweeps of thousands of settings kept finding "winners" that did not survive new data. The fix was to tune on one stretch, test on a hidden later one, check neighboring settings, and compare rankings between windows. Several times the answer was "no edge", and the current setup stayed. Lesson: reporting "nothing beats what we have" is a good result.
+
+**Review before deploy.** A new safety feature was reviewed by an independent checker, who found real bugs: a missing field that could crash it, a setting typo that silently turned the feature off, and an unhandled comment in a settings file. After fixes and a recheck, the verdict was "ready once approved". Lesson: independent review, a fix-and-recheck loop, and an explicit owner yes are all required.
+
+**Own your mistakes.** One report said test orders had filled when they had been cancelled. The next report corrected it first. Lesson: lead with the correction.
+
+**Outside projects were checked read-only.** A new project looked impressive but its "held-out" data was not held out and its cost model was too simple. Lesson: compare the README with the code, and borrow ideas rather than adopt the whole thing.
+
+**Weekly check-in kept running.** The demo-versus-backtest check-in kept comparing strategies at the same pace and flagging drift. Lesson: a small steady routine catches problems early. When the builder's computer was offline, the best move was to report the block once and wait.
+
+## Dec 8, 2026 update
+
+Added skills `blind-window-test`, `review-before-deploy`, `vet-an-outside-project`, plus system prompt and behavior-rule additions. Handoff text now covers relayed requests and offline builders.

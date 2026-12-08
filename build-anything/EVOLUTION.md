@@ -29,3 +29,17 @@ Event alerts (accepted, rejected, filled, cancelled, down, recovered) helped the
 ## What did not change
 
 No deploy or spending without a yes, no secrets in code or chat, no fake test results, and practice accounts only until the owner clearly says otherwise.
+
+## Safe deploys (Nov to Dec 2026)
+
+**The deploy ritual.** A new safety feature (an automatic close before weekends and holidays) went through tests, an independent review, and fixes, then waited for the owner's explicit yes. The owner chose from clear options about open trades. The install was backed up, deployed on the practice setup only, restarted, and checked. Lesson: write the ritual down and follow it every time.
+
+**Blocked is a valid report.** More than once, the owner's computer was offline or the approval prompt went unanswered. The agent said "blocked, nothing changed" once and waited. Lesson: do not loop, and do not work around the approval.
+
+**Reports need a fallback.** A report tool returned nothing because of a file-format quirk. The agent calculated the numbers from the raw log and said so. Lesson: say which method you used.
+
+**Size caps are part of the tool.** The tool shrank an oversized request to the cap and logged it. Lesson: hard limits belong in the tool, not in anyone's memory.
+
+## Dec 8, 2026 update
+
+Added skills `safe-deploy` and `safety-switches`, plus system prompt and behavior-rule additions.
