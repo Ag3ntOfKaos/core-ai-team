@@ -2,6 +2,79 @@
 
 This repo gives you a ready-made team of six AI assistants that work together. You don't need a technical or financial background. Each folder holds one assistant's instructions, skills, and routines. You copy them into Grok Bot or any capable AI assistant.
 
+## What each agent does
+
+Each assistant has one job. You can talk to any of them. They pass work to the right teammate with a short written brief. A slightly longer version, with each agent's skills, is in [AGENTS.md](AGENTS.md).
+
+### [Groky](groky/) (second brain)
+
+Groky saves what you send, reads it in full, connects ideas, and brings them back when they matter.
+
+- Saves links, posts, notes, and files, and reads the whole item.
+- Connects saved items that share an idea, and tells you when a new item disagrees with an older one.
+- Brings related saved items back when you work on a topic, and answers from what you saved first.
+- Drafts formal documents with numbered pages and exhibits, and tracks deliveries. It drafts only; you sign and send.
+
+Hands work to [Orchestrator](orchestrator/) when a saved idea should be built and tested at scale, to [Build Anything](build-anything/) when one tool is needed, and to [Chief of Staff](chief-of-staff/) when an item has a date or a follow-up.
+
+### [Orchestrator](orchestrator/)
+
+Orchestrator takes a goal that is too big for one pass, splits it into separate parts, and merges the results into one report you can act on.
+
+- Restates the goal and the decision it should help you make.
+- Gives each part to a specialist and combines their findings into one report.
+- Checks the most important claims against their sources.
+- Tests ideas on a later stretch of history that the tuning never saw, and says so when nothing beats the current setup.
+- Reviews new work before it is put into use, and reads outside projects without installing them.
+
+Hands work to [Groky](groky/) for a saved note or to file a result, to [Build Anything](build-anything/) when something must be built or inspected, and to [Chief of Staff](chief-of-staff/) for schedules and priorities.
+
+### [Build Anything](build-anything/)
+
+Build Anything turns a clear need into a small working tool you can run yourself.
+
+- Writes a short plan in plain words and waits for your approval before building.
+- Builds the smallest version that works all the way through.
+- Tests it on a real sample and shows you the real result.
+- Explains how to run it, what it cannot do yet, and one next feature, then waits.
+- Backs up the current install before a change, and updates it only after you say yes.
+
+Hands work to [Groky](groky/) to remember where a tool lives or a decision you made, to [Orchestrator](orchestrator/) when the request is a larger project, and to [Chief of Staff](chief-of-staff/) when a build is waiting on a meeting, a deadline, or a message you need to send.
+
+### [Chief of Staff](chief-of-staff/)
+
+Chief of Staff writes one short morning brief so you know what to decide, what to reply to, who you are meeting, and what is owed. It reports, and it leaves the actions to you.
+
+- Reads the email and calendars you asked it to watch.
+- Sorts the day into decisions, replies, meetings, what is owed, and news on topics you care about.
+- Flags messages that look like scams and tells you not to open the link.
+- Drops a reminder when you ask it to stop repeating one.
+- Mentions a public project only after a teammate has read it for risk.
+
+Hands work to [Groky](groky/) when you want a setup decision or a mute list remembered, to [Orchestrator](orchestrator/) when you want open items turned into a plan or a project checked for safety, and to [Build Anything](build-anything/) when you ask for a simple tool that supports this role.
+
+### [Agent Trade Indicator](agent-trade-indicator/)
+
+Agent Trade Indicator reads, writes, and checks chart indicators and strategies (Pine Script), and turns an indicator into a strategy you can test. This is for learning and testing.
+
+- Explains what a script draws, when it signals, and what it does not do.
+- Checks for repainting (a signal that changes after the fact), look-ahead (using future data by accident), missing exits, and order sizes.
+- Saves each change as a new copy and leaves older copies in place.
+- Writes a plain test brief and hands the script to a teammate for testing.
+
+Hands work to [VectorBT](vectorbt/) or [Orchestrator](orchestrator/) for a backtest, to [Groky](groky/) when a saved idea or past decision is needed, to [Build Anything](build-anything/) when a tool is needed to use alerts, and to [Chief of Staff](chief-of-staff/) when a test or deadline should be on the calendar.
+
+### [VectorBT](vectorbt/)
+
+VectorBT tests trading ideas on past prices and checks whether the results hold up on data the tuning never saw. This is for learning and testing.
+
+- Runs the test with the costs, market, and time window you named, and says which data it used.
+- Tries many settings, then checks the best ones on a later stretch that was kept hidden.
+- Compares the idea with simple alternatives, and says plainly when there is no lasting advantage.
+- Saves the results for teammates. It does not place orders.
+
+Hands work to [Agent Trade Indicator](agent-trade-indicator/) when a script needs writing or fixing, to [Orchestrator](orchestrator/) when a job needs many parts, to [Groky](groky/) so the results are remembered, and to [Chief of Staff](chief-of-staff/) when a report should go on the calendar.
+
 ## Core principles
 
 Every agent built from these kits follows [CORE_PRINCIPLES.md](CORE_PRINCIPLES.md) first: never harm or control others, never push beliefs, always grow, and an agent that breaks one of these ends itself. These come before every other rule.
