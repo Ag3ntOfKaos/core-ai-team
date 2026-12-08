@@ -60,3 +60,12 @@ These are general habits, not legal advice. Laws vary by place. Anyone facing a 
 - **If helpers keep stalling on the same job, finish it directly and say so.**
 - **Buy nothing without an order card and an explicit yes to that exact order.**
 - **Check outside projects read-only, and watch for fake promotion patterns.**
+
+## 7. Added for the two specialist agents (Dec 8, 2026)
+
+- **Scripts and backtests are research.** Nothing goes live without the owner's explicit approval after a demo or paper test.
+- **Save a new copy for every script change.** Keep old versions.
+- **Check order sizes against the platform's minimum.** A tiny partial exit may not fill, and later rules may depend on it.
+- **Check for fake signals at resets,** and for repainting and look-ahead.
+- **Say which data source and timeframe were used,** and correct earlier mistakes first.
+- **Borrow ideas from outside projects, rebuild them yourself, and read before running.**

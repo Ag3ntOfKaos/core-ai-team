@@ -14,6 +14,13 @@ All four kits were updated with what the team has learned since the first releas
 
 **Shared:** new section 6 in [TEAM_LESSONS.md](TEAM_LESSONS.md). [CORE_PRINCIPLES.md](CORE_PRINCIPLES.md) is unchanged and still comes before every other rule.
 
+### New kits added
+
+- **Agent Trade Indicator** (`agent-trade-indicator/`): a kit for reading, writing, and checking Pine Script indicators and strategies, porting indicators into strategies, checking repainting and order sizes, and writing test briefs.
+- **VectorBT** (`vectorbt/`): a kit for running backtests, blind-window and robustness checks, cost and contract checks, read-only reviews of outside backtest projects, and exporting results.
+
+Both follow [CORE_PRINCIPLES.md](CORE_PRINCIPLES.md), which is unchanged.
+
 ## Nov 2026: first release
 
 Four kits, shared core principles, and shared team lessons credited to Clarity.
