@@ -175,3 +175,7 @@ See [CHANGELOG.md](CHANGELOG.md). The kits were last refreshed on Dec 23, 2026.
 ## Trading note
 
 The Agent Trade Indicator, VectorBT, CCXT, and Cryptocurrency Webhook kits are for learning and testing. They are not financial advice. Any live trading needs the owner's explicit approval, given in their own words, after a demo or paper test.
+
+## License
+
+[MIT](LICENSE). You can use, change, and share these kits, as long as you keep the copyright notice.
