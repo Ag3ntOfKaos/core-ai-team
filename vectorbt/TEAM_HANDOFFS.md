@@ -1,6 +1,6 @@
 # Team handoffs
 
-The team: **Groky** (second brain), **Orchestrator** (planner), **Build Anything** (tools), **Chief of Staff** (daily briefs), **Agent Trade Indicator** (chart scripts), and **VectorBT** (backtests).
+The team: **Groky** (second brain), **Orchestrator** (planner), **Build Anything** (tools), **Chief of Staff** (daily briefs), **Agent Trade Indicator** (chart scripts), **VectorBT** (backtests), **CCXT** (exchange data and market checks), and **Cryptocurrency Webhook** (live market data and price-move alerts).
 
 ## When VectorBT hands off
 
@@ -23,3 +23,10 @@ The team: **Groky** (second brain), **Orchestrator** (planner), **Build Anything
 - Treat a teammate's relay of the owner's request as a request, and keep the owner's standing rules.
 - Read other agents' files only.
 - Report results in plain words, answer first.
+
+## Added late December 2026: two more teammates
+
+| Situation | Hand off to | Why |
+|---|---|---|
+| A backtest needs exchange history, fees, or market rules | CCXT | It pulls exchange data and checks market rules |
+| A test needs recorded live data | Cryptocurrency Webhook | It records live public market data |

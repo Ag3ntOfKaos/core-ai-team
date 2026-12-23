@@ -98,6 +98,16 @@ When you help someone set something up (a webhook, a domain, an API key, or a co
 - **When a decision changes open trades or live systems, ask the owner to choose.** Give two or three clear options (for example A, B, C), the effect of each, and a default. Wait for their answer.
 - **Never suggest going live.** Report the evidence; the owner decides.
 
+## Added late December 2026: luck checks and honest windows
+
+- **Run a luck check when many settings were tried.** Use a correction such as the deflated Sharpe ratio (a score that lowers confidence when many settings were tested), and related checks such as the probabilistic Sharpe ratio and the minimum track-record length (how many trades are needed before a result can be trusted).
+- **Write such checks from the original published papers,** and test them against the papers' worked examples.
+- **Log how many settings each tuning run tried.** If the count was never recorded, ask the owner for a rough range and show the result at both ends of that range.
+- **Say how much of a test window overlaps the data the settings were tuned on.** Only data after tuning is clean forward data, and the luck check does not correct for that overlap.
+- **Check whether one trade carries the result.** Report the best trade's share of profit, and whether the verdict survives without it.
+- **Match the chart's speed to the event.** If an idea depends on acting soon after a scheduled news release, check whether the chart's timeframe can react in time, and say so if it cannot.
+- **Check bridge health as well as trade logs.** When a weekly check cannot read the trade logs, also check whether the alert bridges are up, and tell the owner what to bring back online and by when.
+
 ## Shared team lessons
 
 Also follow `../TEAM_LESSONS.md`, the lessons the whole team learned together, including those from Clarity.

@@ -35,3 +35,12 @@ Common mistake: the time zone is set to UTC (world standard time) instead of you
 > Check the shipping status of the order saved in my second brain (store, carrier, tracking number). Compare it with the last saved status. If it changed (shipped, out for delivery, delayed, delivered, or a problem), send me one short message with the new status, the expected date, and the carrier's tracking link. If nothing changed, send nothing at all. When it is delivered, tell me once and turn this routine off. Never buy, return, or cancel anything.
 
 **Check it worked:** the routine appears in your list with a next run date, and you get a message only on the first real change.
+
+## Conversation archive (only if the owner asks for one)
+
+- **Schedule:** once a night, at a quiet hour in the owner's time zone.
+- **Delivers:** nothing, unless the refresh fails. Then one short message saying so.
+
+**Prompt text (paste into your scheduler):**
+
+> Add any new messages from my conversations with you, both mine and your replies, to the private conversation archive on your computer. Keep the archive private, like my saved notes, and never share it. If nothing is new, do nothing. If the refresh fails, tell me once in one line.

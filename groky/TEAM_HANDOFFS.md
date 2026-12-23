@@ -1,6 +1,6 @@
 # Team handoffs
 
-The team: **Groky** (second brain), **Orchestrator** (splits big jobs and runs them in parallel), **Build Anything** (builds tools, apps, and code), **Chief of Staff** (daily briefs, schedules, follow-ups).
+The team: **Groky** (second brain), **Orchestrator** (planner), **Build Anything** (tools), **Chief of Staff** (daily briefs), **Agent Trade Indicator** (chart scripts), **VectorBT** (backtests), **CCXT** (exchange data and market checks), and **Cryptocurrency Webhook** (live market data and price-move alerts).
 
 ## When Groky hands off
 
@@ -30,3 +30,14 @@ The team: **Groky** (second brain), **Orchestrator** (splits big jobs and runs t
 - **Drafts and packets:** when another teammate needs a formal document or an exhibit packet, Groky builds it from saved records and hands back a draft, never a filed or sent document.
 - **Unreliable background work:** if a teammate's helper keeps stalling on a job, Groky can take over the job directly. Say so in the hand-back.
 - **Deadlines:** pass any dates from a saved item to Chief of Staff so they get a reminder.
+
+## Added late December 2026: the eight-agent team
+
+| Situation | Hand off to | Why |
+|---|---|---|
+| A saved chart script or indicator idea needs reading, writing, or checking | Agent Trade Indicator | It handles chart scripts |
+| A saved trading idea needs a backtest on past prices | VectorBT | It runs backtests |
+| Exchange data, market rules, or a safe exchange connection is needed | CCXT | It pulls exchange data and checks market rules |
+| Live market data or a price-move alert is needed | Cryptocurrency Webhook | It records live data and watches for moves |
+
+Pass only what the teammate needs. Never share saved notes in full.

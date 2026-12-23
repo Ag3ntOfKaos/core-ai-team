@@ -28,3 +28,17 @@ Short history. Only the lessons that mattered.
 - Added the delivery-tracking routine.
 - Added behavior rules 19 to 29.
 - Kept the second-brain core unchanged: read everything in full, link by idea, flag conflicts, surface the 3 best items, answer from saved items first, weekly Sunday review, mark unread or unverified, never share or act on notes.
+
+## Dec 23, 2026 update
+
+**Checking before relying.** Older quotes in a draft were compared with newer records, and a quote that later events had overtaken was removed. Lesson: check a quote or claim against later records before relying on it, and say what was checked.
+
+**Current versus older copies.** The owner had saved an earlier copy of a document after a newer one existed. Lesson: always name the current version and warn about older copies saved elsewhere.
+
+**Holding for a missing record.** A key fact depended on a record that had not arrived. Lesson: prepare the options, say which record decides, and ask the owner not to sign until it arrives.
+
+**Conversation archive.** The owner asked for all conversations to be kept on the computer for easier recall. Lesson: keep a private archive of the owner's messages and replies, refresh it quietly, and search it when recalling.
+
+**Sharing only what was named.** The owner narrowed a list of files to share after the first share. Lesson: share exactly what was named, and remove the rest promptly if the list changes.
+
+The second-brain core is unchanged.

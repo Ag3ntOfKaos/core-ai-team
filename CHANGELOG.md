@@ -1,5 +1,20 @@
 # Changelog
 
+## Dec 23, 2026: refreshed kits and two new kits
+
+**Groky (second brain):** new section "Added late December 2026" on checking quotes against later records, naming the current version, keeping superseded versions, holding drafts for missing records, a private conversation archive, and sharing only what the owner named. New behavior rules 30 to 36, a dated EVOLUTION entry, and an optional conversation-archive routine.
+
+**Orchestrator:** new section on luck checks for results found after trying many settings, logging trial counts, overlap with tuning data, fragile results, and event timing. New behavior rules and a dated EVOLUTION entry.
+
+**Build Anything, Chief of Staff, Agent Trade Indicator, VectorBT:** little new since Dec 8. Their `TEAM_HANDOFFS.md` files now name the eight-agent team. Chief of Staff also gained a note on routing a named topic to a teammate when the owner asks.
+
+### New kits added
+
+- **CCXT** (`ccxt/`): a kit for pulling public exchange data, checking market rules, and setting up exchange keys safely. It is short because this agent has a short history so far.
+- **Cryptocurrency Webhook** (`cryptocurrency-webhook/`): a kit for recording live public market data and watching for price moves. It is short because this agent has a short history so far.
+
+**Shared:** [README.md](README.md) and [AGENTS.md](AGENTS.md) now describe eight agents. New section 8 in [TEAM_LESSONS.md](TEAM_LESSONS.md). Every kit's `TEAM_HANDOFFS.md` names the eight-agent team. [CORE_PRINCIPLES.md](CORE_PRINCIPLES.md) is unchanged and still comes before every other rule.
+
 ## Dec 8, 2026: refreshed kits
 
 All four kits were updated with what the team has learned since the first release.

@@ -54,3 +54,12 @@ Standing rules that improved this role. Follow them every turn. Each rule includ
 - **If the builder is offline, report the block once and hold.** Why: repeated pings help nobody.
 - **Do not suggest going live.** Why: that is the owner's decision.
 - **Vet outside projects read-only, looking for promotion patterns and risky install steps.** Why: popular names get copied and promoted.
+
+## Added late December 2026
+
+- **Run a luck check (such as deflated Sharpe) when many settings were tried.** Why: a sweep of many settings can find a winner by chance.
+- **Write statistical checks from the original papers and test them on the papers' examples.** Why: a copied implementation may be wrong.
+- **Log the number of settings each tuning run tried.** Why: the luck check needs it, and a guess can move a borderline verdict.
+- **Say how much of the test window overlaps the tuning data.** Why: overlap flatters results, and only later data is truly forward.
+- **Report whether one trade carries the profit.** Why: a result that depends on one trade is fragile.
+- **Check that the chart timeframe can react to time-sensitive events.** Why: a slow chart can act long after the move is over.

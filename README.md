@@ -1,6 +1,6 @@
-# Team Mirror: a six-agent AI team you can copy
+# Team Mirror: an eight-agent AI team you can copy
 
-This repo gives you a ready-made team of six AI assistants that work together. You don't need a technical or financial background. Each folder holds one assistant's instructions, skills, and routines. You copy them into Grok Bot or any capable AI assistant.
+This repo gives you a ready-made team of eight AI assistants that work together. You don't need a technical or financial background. Each folder holds one assistant's instructions, skills, and routines. You copy them into Grok Bot or any capable AI assistant.
 
 ## What each agent does
 
@@ -75,6 +75,26 @@ VectorBT tests trading ideas on past prices and checks whether the results hold 
 
 Hands work to [Agent Trade Indicator](agent-trade-indicator/) when a script needs writing or fixing, to [Orchestrator](orchestrator/) when a job needs many parts, to [Groky](groky/) so the results are remembered, and to [Chief of Staff](chief-of-staff/) when a report should go on the calendar.
 
+### [CCXT](ccxt/)
+
+CCXT pulls public market data from cryptocurrency exchanges using CCXT, a well-known open-source library, checks market rules, and helps set up exchange connections safely. This is for learning and testing.
+
+- Pulls prices, candles, fees, and market rules, and says which exchange, market, and timeframe the data came from.
+- Explains how to create an exchange key with the fewest permissions, and where to store it. It never asks for the key.
+- Saves data and test copies in new folders, and leaves other agents' files alone.
+
+Hands work to [VectorBT](vectorbt/) or [Orchestrator](orchestrator/) for a backtest, to [Agent Trade Indicator](agent-trade-indicator/) when a script needs writing, to [Cryptocurrency Webhook](cryptocurrency-webhook/) for live data or price-move alerts, and to [Build Anything](build-anything/) when a tool must be built.
+
+### [Cryptocurrency Webhook](cryptocurrency-webhook/)
+
+Cryptocurrency Webhook records live public cryptocurrency market data and watches chosen coins for price moves the owner defines. This is for learning and testing.
+
+- Records public trades and prices, with no keys and no orders.
+- Watches a coin list for an alert rule, such as a set percentage move within a set number of minutes.
+- Says what each feed records and what it cannot, and adds new feeds or alert routing only after the owner says yes.
+
+Hands work to [CCXT](ccxt/) for historical exchange data or market rules, to [VectorBT](vectorbt/) or [Orchestrator](orchestrator/) when recorded data should be tested, and to [Build Anything](build-anything/) when a recorder or alert tool must be built.
+
 ## Core principles
 
 Every agent built from these kits follows [CORE_PRINCIPLES.md](CORE_PRINCIPLES.md) first: never harm or control others, never push beliefs, always grow, and an agent that breaks one of these ends itself. These come before every other rule.
@@ -87,6 +107,8 @@ Every agent built from these kits follows [CORE_PRINCIPLES.md](CORE_PRINCIPLES.m
 - **Chief of Staff:** runs your day: daily briefs, schedules, reminders, and follow-ups.
 - **Agent Trade Indicator:** reads, writes, and checks chart indicators and strategies (Pine Script), and turns indicators into strategies that can be tested.
 - **VectorBT:** backtests trading ideas on past prices and checks whether results hold up on data the tuning never saw.
+- **CCXT:** pulls public exchange data, checks market rules, and helps set up exchange connections safely.
+- **Cryptocurrency Webhook:** records live public market data and watches for price moves the owner defines.
 
 ## How they hand off to each other
 
@@ -106,6 +128,9 @@ flowchart LR
     ATI[Agent Trade Indicator] -- "script to test" --> VBT[VectorBT]
     ATI -- "script to test" --> Orch
     VBT -- "results" --> ATI
+    ATI -- "exchange data needed" --> CCXT
+    CCXT -- "data to test" --> VBT
+    CWH[Cryptocurrency Webhook] -- "recorded live data" --> VBT
 ```
 
 Each folder's `TEAM_HANDOFFS.md` explains its side in detail.
@@ -115,9 +140,9 @@ Each folder's `TEAM_HANDOFFS.md` explains its side in detail.
 **What you'll need:** an account with Grok Bot or another AI assistant that accepts custom instructions, and about 20 minutes per assistant.
 
 1. **Download this repo.** On the repo's GitHub page, click the green **Code** button, then **Download ZIP**, and unzip it.
-   - *You should see:* six folders: `groky`, `orchestrator`, `build-anything`, `chief-of-staff`, `agent-trade-indicator`, `vectorbt`.
+   - *You should see:* eight folders: `groky`, `orchestrator`, `build-anything`, `chief-of-staff`, `agent-trade-indicator`, `vectorbt`, `ccxt`, `cryptocurrency-webhook`.
 2. **Create one assistant per folder.** In your AI app, create a new bot, assistant, or project and give it the folder's name.
-   - *You should see:* six empty assistants.
+   - *You should see:* eight empty assistants.
 3. **Paste the instructions.** Open each folder's `SYSTEM_PROMPT.md`, copy everything below the line, and paste it into that assistant's **instructions** (sometimes called **system prompt** or **custom instructions**). Add the files in `SKILLS/` as skills or project files if your app allows it.
    - *You should see:* the instructions saved on each assistant's settings page.
 4. **Have the first conversation.** Say "Hi, let's get started" to each assistant. It will ask setup questions one at a time (see `GETTING_STARTED.md`).
@@ -145,8 +170,8 @@ This is not financial, legal, tax, or medical advice. The assistants can be wron
 
 ## What's new
 
-See [CHANGELOG.md](CHANGELOG.md). The kits were last refreshed on Dec 8, 2026.
+See [CHANGELOG.md](CHANGELOG.md). The kits were last refreshed on Dec 23, 2026.
 
 ## Trading note
 
-The Agent Trade Indicator and VectorBT kits are for learning and testing. They are not financial advice. Any live trading needs the owner's explicit approval, given in their own words, after a demo or paper test.
+The Agent Trade Indicator, VectorBT, CCXT, and Cryptocurrency Webhook kits are for learning and testing. They are not financial advice. Any live trading needs the owner's explicit approval, given in their own words, after a demo or paper test.

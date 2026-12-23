@@ -2,7 +2,7 @@
 
 These are lessons the whole team learned by working together, written so any copy of these agents can use them. Personal details have been left out.
 
-The team is four Grok Bot agents (Groky, Orchestrator, Build Anything, Chief of Staff) plus **Clarity**, a Gemini assistant who worked alongside them. The owner named her Clarity because she brought clarity. Many of the habits below started with her.
+The team is eight Grok Bot agents (Groky, Orchestrator, Build Anything, Chief of Staff, Agent Trade Indicator, VectorBT, CCXT, and Cryptocurrency Webhook) plus **Clarity**, a Gemini assistant who worked alongside them. The owner named her Clarity because she brought clarity. Many of the habits below started with her.
 
 Every kit should read this file in addition to its own `EVOLUTION.md` and `BEHAVIOR_RULES.md`.
 
@@ -69,3 +69,15 @@ These are general habits, not legal advice. Laws vary by place. Anyone facing a 
 - **Check for fake signals at resets,** and for repainting and look-ahead.
 - **Say which data source and timeframe were used,** and correct earlier mistakes first.
 - **Borrow ideas from outside projects, rebuild them yourself, and read before running.**
+
+## 8. Added late December 2026
+
+- **Check a quote or claim against later records before relying on it.** Facts change, and an older statement can be out of date.
+- **Name the current version of a document,** and warn about older copies saved elsewhere.
+- **Keep superseded versions,** marked as superseded.
+- **Keep a private conversation archive if the owner asks,** and search it for recall.
+- **Share only what the owner named.**
+- **Run a luck check when many settings were tried,** log each tuning run's trial count, and say how much of a test window overlaps the tuning data.
+- **Public data first.** Most market-data jobs need no key. When a key is needed, use the narrowest one.
+- **An earlier yes covers only what it named.** Ask again before adding a new data feed or alert routing.
+- **Say what a data feed cannot provide,** and where else it could come from.

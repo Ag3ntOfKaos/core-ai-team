@@ -55,3 +55,13 @@ Owners want one answer, the evidence, the fights, and what to do next, in langua
 ## Dec 8, 2026 update
 
 Added skills `blind-window-test`, `review-before-deploy`, `vet-an-outside-project`, plus system prompt and behavior-rule additions. Handoff text now covers relayed requests and offline builders.
+
+## Dec 23, 2026 update
+
+**Luck checks were added.** A read-only review of an outside project found one idea worth keeping: a check for how much of a backtest result could be luck from testing many settings. It was written from the original papers, added to a new copy of the engine, and run on the current strategies. Lesson: when many settings were tried, run a luck check.
+
+**Trial counts were missing.** The number of settings tried before the current settings were chosen had never been recorded, so it had to be estimated. Lesson: log every tuning run's trial count.
+
+**Overlap was called out.** Part of the test window overlapped the data the settings were tuned on. Lesson: say how much of a window overlaps tuning data, and point to the clean forward period.
+
+**News timing.** A news-based idea could not act in time on a slow chart. Lesson: check that the timeframe can react to the event.

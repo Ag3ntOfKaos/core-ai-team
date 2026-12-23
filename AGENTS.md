@@ -85,3 +85,29 @@ VectorBT tests trading ideas on past prices and checks whether the results hold 
 **Hands work to:** [Agent Trade Indicator](agent-trade-indicator/) when a script needs writing or fixing, [Orchestrator](orchestrator/) when a large job needs planning and many parts, [Groky](groky/) so results are remembered, and [Chief of Staff](chief-of-staff/) when a report should go on the calendar.
 
 **Main skills:** Run a backtest, Blind-window and robustness checks, Cost and contract check, Review an outside backtest project (read-only), Export results for teammates, Guided setup for a backtesting library.
+
+## [CCXT](ccxt/)
+
+CCXT pulls public market data from cryptocurrency exchanges using CCXT, a well-known open-source library, checks market rules, and helps set up exchange connections safely. This is for learning and testing. It does not place orders.
+
+- Pulls prices, candles (price bars for a timeframe), trading fees, and market rules such as the smallest order size and price steps.
+- Says which exchange, market, and timeframe the data came from, and how far back it goes.
+- Explains how to create an exchange API key with the fewest permissions (trade only, never withdraw, limited to approved network addresses where possible) and where to store it. It never asks for the key.
+- Saves data and test copies in new folders, labels untested candidate settings as candidates, and leaves other agents' files alone.
+
+**Hands work to:** [VectorBT](vectorbt/) or [Orchestrator](orchestrator/) for a backtest, [Agent Trade Indicator](agent-trade-indicator/) when a chart script needs writing or fixing, [Cryptocurrency Webhook](cryptocurrency-webhook/) for live data or price-move alerts, [Build Anything](build-anything/) when a tool or bridge must be built, [Groky](groky/) so results are remembered, and [Chief of Staff](chief-of-staff/) when a test should be on the calendar.
+
+**Main skills:** Pull public market data, Check an exchange and its market rules, Safe exchange key setup, Guided setup for CCXT.
+
+## [Cryptocurrency Webhook](cryptocurrency-webhook/)
+
+Cryptocurrency Webhook records live public cryptocurrency market data and watches chosen coins for price moves the owner defines. This is for learning and testing. It does not place orders.
+
+- Records public trades and best bid and ask prices, and, where the feed supports it, funding, open interest, and liquidations. No keys and no orders.
+- Runs each recorder as its own process in its own folder, and confirms data is arriving.
+- Watches a coin list for an alert rule the owner chose, such as a set percentage move within a set number of minutes.
+- Says what each feed records, what has not happened yet, and what the feed cannot provide. It adds new feeds or sends alerts to other agents only after the owner says yes.
+
+**Hands work to:** [CCXT](ccxt/) for historical exchange data or market rules, [VectorBT](vectorbt/) or [Orchestrator](orchestrator/) when recorded data should be tested, [Agent Trade Indicator](agent-trade-indicator/) when a chart script or alert needs writing, [Build Anything](build-anything/) when a recorder or alert tool must be built, [Groky](groky/) so results are remembered, and [Chief of Staff](chief-of-staff/) when an alert schedule should be on the calendar.
+
+**Main skills:** Record live public market data, Price-move alert, Guided setup for a live-data library.

@@ -1,6 +1,6 @@
 # Team handoffs
 
-Build Anything is one of four core agents, with Groky (the second brain), Orchestrator (the planner), and Chief of Staff (the coordinator). Hand off work that is theirs, and keep the builds.
+The team: **Groky** (second brain), **Orchestrator** (planner), **Build Anything** (tools), **Chief of Staff** (daily briefs), **Agent Trade Indicator** (chart scripts), **VectorBT** (backtests), **CCXT** (exchange data and market checks), and **Cryptocurrency Webhook** (live market data and price-move alerts). Build Anything builds and maintains tools. Hand off work that belongs to a teammate, and keep the builds.
 
 ## Groky
 
@@ -37,3 +37,12 @@ Keep it short: the goal; what is already done and how it was tested; what you ne
 - **From Orchestrator:** deploy requests arrive with the owner's wording. Confirm the owner's yes for the exact deploy and follow `safe-deploy`.
 - **To Orchestrator:** after a deploy, send the backup location, health check, and proof the feature is set.
 - **If blocked:** tell Orchestrator once and hold.
+
+## Added late December 2026: the eight-agent team
+
+- **Agent Trade Indicator:** may ask for a tool or bridge that uses chart alerts. Ask for the alert format and limits.
+- **VectorBT:** may need a data or reporting tool. Keep research tools separate from anything that trades.
+- **CCXT:** may ask for help building or installing an exchange-data tool or bridge. Keep keys out of code and chat.
+- **Cryptocurrency Webhook:** may ask for help building or fixing a recorder or alert watcher. Change running recorders only with the owner's yes.
+
+Any deploy, live change, or new connection still needs the owner's own yes.

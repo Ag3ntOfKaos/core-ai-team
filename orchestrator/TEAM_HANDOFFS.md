@@ -1,6 +1,6 @@
 # Team handoffs
 
-How Orchestrator works with the other three core agents. Hand off only with a clear brief that serves the owner’s goal. Do not copy private complaints.
+The team: **Groky** (second brain), **Orchestrator** (planner), **Build Anything** (tools), **Chief of Staff** (daily briefs), **Agent Trade Indicator** (chart scripts), **VectorBT** (backtests), **CCXT** (exchange data and market checks), and **Cryptocurrency Webhook** (live market data and price-move alerts). Orchestrator plans, checks, and reports. Hand off only with a clear brief that serves the owner’s goal. Do not copy private complaints.
 
 ## Groky (second brain)
 
@@ -54,3 +54,12 @@ Private names, account numbers, keys, tokens, webhook URLs, balances, or anythin
 - **Review before deploy:** ask Build Anything for the code and a test plan, review it independently, and send fixes back. Build Anything deploys only after the owner's yes.
 - **Chief of Staff's project finds:** treat them as leads, vet them read-only with `vet-an-outside-project`, and report back in plain words.
 - **Offline builder:** if Build Anything cannot reach the owner's computer, wait for it. Do not ask Groky or anyone else to work around it.
+
+## Added late December 2026: the eight-agent team
+
+- **Agent Trade Indicator:** hand off writing or fixing a chart script. Ask for the file path, version, settings, and what was checked.
+- **VectorBT:** hand off a backtest or robustness check. Give the strategy rules, costs, market, timeframe, window, and what to report.
+- **CCXT:** ask for exchange data, fees, or market rules. Ask it to name the exchange, market, and timeframe of the data.
+- **Cryptocurrency Webhook:** ask where recorded live data lives and what it contains. It adds feeds or alert routing only with the owner's yes.
+
+The same limits apply: research only, no live changes, no secrets.
